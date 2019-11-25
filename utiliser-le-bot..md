@@ -16,5 +16,5 @@ nano botConfig.json
 npm install
 node index.js
 ```
-Apres la commande `nano botConfig.json` modifiez le tokken trouvable sur [https://discordapp.com/developers/applications/](Le portaille developeur de Discord) Crée une application cliquez sur bot crez un bot et copiez le tokken. tapez ctrl+x y entré.
+Apres la commande `nano botConfig.json` modifiez le tokken trouvable sur [Le portaille developeur de Discord](https://discordapp.com/developers/applications/) Crée une application cliquez sur bot crez un bot et copiez le tokken. tapez ctrl+x y entré.
 Le bot est pret il ne vous reste plus qu'as l'inviter sur votre serveur.
